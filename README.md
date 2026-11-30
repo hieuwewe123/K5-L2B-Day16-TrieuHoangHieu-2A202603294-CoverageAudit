@@ -144,7 +144,7 @@ Không có ngưỡng nào cho ra *đúng 7 cụm* với precision bằng 1, nên
 
 | Thành viên | Mã học viên |
 |---|---|
-| Triệu Hoàng Hiếu | 2A0202603294 |
+| Triệu Hoàng Hiếu | 2A202603294 |
 | Hà Huy Dũng | 2A202603271 |
 
 **Đóng góp:** Hà Huy Dũng phụ trách chính việc triển khai và hoàn thiện bài làm. Triệu Hoàng Hiếu phối hợp hỗ trợ thực hiện và hoàn thiện bài cùng nhóm.
