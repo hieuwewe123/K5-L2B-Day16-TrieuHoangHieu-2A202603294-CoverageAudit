@@ -1,0 +1,10 @@
+# Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+# Local data and credentials
+data/
+.env
+.env.*
+!.env.example
+*.pem
