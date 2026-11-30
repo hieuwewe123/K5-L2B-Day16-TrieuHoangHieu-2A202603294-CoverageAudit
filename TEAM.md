@@ -14,5 +14,5 @@
 
 ## Đóng góp của từng thành viên
 
-- **Hà Huy Dũng — 2A202603271:** thực hiện phần lớn bài làm.
-- **Triệu Hoàng Hiếu — 2A0202603294:** hỗ trợ trong quá trình thực hiện.
+- **Hà Huy Dũng — 2A202603271:** phụ trách chính việc triển khai và hoàn thiện bài làm.
+- **Triệu Hoàng Hiếu — 2A0202603294:** phối hợp hỗ trợ thực hiện và hoàn thiện bài cùng nhóm.
