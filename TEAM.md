@@ -12,4 +12,7 @@
 - Triển khai pHash/CLIP, ma trận trước/sau và quét ngưỡng.
 - Kiểm cặp ảnh, hoàn thiện notebook và báo cáo.
 
-Phân công theo từng người: chờ hai thành viên xác nhận đóng góp thực tế.
+## Đóng góp của từng thành viên
+
+- **Hà Huy Dũng — 2A202603271:** thực hiện phần lớn bài làm.
+- **Triệu Hoàng Hiếu — 2A0202603294:** hỗ trợ trong quá trình thực hiện.

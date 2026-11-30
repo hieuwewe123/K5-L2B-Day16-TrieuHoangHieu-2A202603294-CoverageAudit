@@ -147,7 +147,7 @@ Không có ngưỡng nào cho ra *đúng 7 cụm* với precision bằng 1, nên
 | Triệu Hoàng Hiếu | 2A0202603294 |
 | Hà Huy Dũng | 2A202603271 |
 
-**Đóng góp:** Nhóm cần xác nhận phân công thực tế cho các phần dữ liệu, pHash/CLIP, kiểm chứng và báo cáo.
+**Đóng góp:** Hà Huy Dũng thực hiện phần lớn bài làm. Triệu Hoàng Hiếu hỗ trợ trong quá trình thực hiện.
 
 **Bước demo:** chạy lại ô *6. Ma trận trước/sau* và ô *8. Quét ngưỡng*, sau đó giải thích ca gộp sai `kitti-040`/`kitti-044` (ảnh ở notebook mục 7c).
 
