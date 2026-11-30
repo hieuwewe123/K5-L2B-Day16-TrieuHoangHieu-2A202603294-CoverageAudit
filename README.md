@@ -142,10 +142,12 @@ Không có ngưỡng nào cho ra *đúng 7 cụm* với precision bằng 1, nên
 
 ## Demo và đóng góp
 
-| Thành viên | Phần việc |
+| Thành viên | Mã học viên |
 |---|---|
-| Thành viên 1 *(điền tên)* | Chọn dữ liệu KITTI, kiểm giấy phép, manifest, định nghĩa ô và chỉ tiêu, xác minh cảnh bằng timestamp và ảnh |
-| Thành viên 2 *(điền tên)* | Code pHash/CLIP, kiểm cặp bằng mắt, ma trận trước/sau, quét ngưỡng, notebook Colab |
+| Triệu Hoàng Hiếu | 2A0202603294 |
+| Hà Huy Dũng | 2A202603271 |
+
+**Đóng góp:** Nhóm cần xác nhận phân công thực tế cho các phần dữ liệu, pHash/CLIP, kiểm chứng và báo cáo.
 
 **Bước demo:** chạy lại ô *6. Ma trận trước/sau* và ô *8. Quét ngưỡng*, sau đó giải thích ca gộp sai `kitti-040`/`kitti-044` (ảnh ở notebook mục 7c).
 
