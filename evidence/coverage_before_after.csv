@@ -1,0 +1,9 @@
+cell_id,target,so_anh,cum_phash,cum_clip,so_canh_xac_minh,thieu_canh,thieu_neu_dem_anh
+city_day,2,35,30,6,3,0,0
+residential_day,2,19,15,1,2,0,0
+road_day,2,30,26,1,1,1,0
+campus_day,2,19,1,1,1,1,0
+city_night,2,0,0,0,0,2,2
+residential_night,2,0,0,0,0,2,2
+road_night,2,0,0,0,0,2,2
+campus_night,2,0,0,0,0,2,2

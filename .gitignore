@@ -1,0 +1,12 @@
+# Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+# Local data and credentials
+data/
+.env
+.env.*
+!.env.example
+*.pem
+day16_D/
+day16_D_submission.zip

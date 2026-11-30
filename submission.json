@@ -1,0 +1,26 @@
+{
+  "schema": "day16-codex-v1",
+  "group_id": "2A202603271",
+  "track": "D",
+  "status": "completed",
+  "protocol": {
+    "pool": "kitti-raw-7drives-stride10-v1",
+    "evaluation_unit": "scene",
+    "baseline": {
+      "name": "Đếm ảnh trước khi gộp (mỗi ảnh = 1 mẫu)",
+      "seed": null
+    },
+    "proposed": {
+      "name": "Gộp gần trùng bằng pHash (ham<=10) và CLIP ViT-B/32 (cos>=0.90); đếm cảnh theo drive_id đã xác minh",
+      "seed": null
+    },
+    "split_rule": "Toàn bộ 7 drive KITTI raw, 1 khung/10 khung (1 s); so sánh hai cách đếm trên cùng tập ảnh và cùng 8 ô quota; không có tập train/test.",
+    "verification_rule": "Cảnh = drive_id (chuyến thu) đối chiếu đường dẫn nguồn + timestamp + xem ảnh; kiểm bằng mắt các cặp liền kề, mọi cặp khác chuyến bị gộp và 5 cặp khác chuyến giống nhất.",
+    "scene_basis": "verified",
+    "coverage_axes": [
+      "road_type",
+      "time_of_day"
+    ],
+    "grouping_rule": "Cảnh xác minh: gộp theo drive_id. Cụm ước lượng: thành phần liên thông với pHash Hamming<=10 hoặc CLIP cosine>=0.90; cụm chỉ dùng để ước lượng, không gọi là cảnh."
+  }
+}
